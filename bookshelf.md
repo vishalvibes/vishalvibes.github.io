@@ -69,6 +69,7 @@ permalink: /bookshelf
 - [The Day You Became A Better Writer - Blog](https://sorfis.com/wp-content/uploads/2021/09/Writing-Tips-Scott-Adams-DFW-Sowin-compilation-Zweig.pdf)
 - [Letting Go: The Pathway of Surrender](https://www.goodreads.com/en/book/show/16098910)
 - [The Last Question - Short Story](https://users.ece.cmu.edu/~gamvrosi/thelastq.html)
+- [Cargo Cult Science - Essay](https://calteches.library.caltech.edu/51/2/CargoCult.htm)
 - [Tools of Titans](https://www.goodreads.com/en/book/show/31823677)
 - [Mastery](https://www.goodreads.com/book/show/13589182-mastery)
 - [The Bitter Lesson - Article](https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf)
