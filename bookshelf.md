@@ -16,7 +16,6 @@ permalink: /bookshelf
 - [The Dip - Seth Godin](https://goodreads.com/book/show/324748.The_Dip_A_Little_Book_That_Teaches_You_When_to_Quit__and_When_to_Stick_)
 - [Getting Real](https://basecamp.com/gettingreal/01.1-what-is-getting-real)
 - [Why Figma Wins - Article](https://kwokchain.com/2020/06/19/why-figma-wins/)
-- [The Inner Game of Tennis](https://www.goodreads.com/en/book/show/905.The_Inner_Game_of_Tennis)
 - [The Fountainhead](https://www.goodreads.com/book/show/2122.The_Fountainhead)
 - [Chrome Comic](https://www.google.com/googlebooks/chrome/big_00.html)
 - [Siddhartha - Hermann Hesse](https://www.goodreads.com/book/show/52036.Siddhartha)
