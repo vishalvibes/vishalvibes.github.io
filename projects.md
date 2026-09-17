@@ -9,8 +9,8 @@ permalink: /projects
 
 A running list of things I've built — products, side projects and experiments.
 
-- Yappy - Cursor for personal brand - 🚧 *building*
-- [Harmony AI](https://getharmony.ai) — The AI OS for Professional Services — 🚧 *building*
+
+- [Harmony AI](https://getharmony.ai) — The AI communications manager for EMs — ❌ *wrong market segment, product too complex*
 - Cheatsheet — AI email and message writer — ❌ *quit*
 - FocusFairy — Selective distraction blocker for Chrome — ❌ *quit due to self-destructive idea*
 - DevRelGPT — AI blog writer for DevTools startups — ✅ *paying customer, but quit — didn't believe in AI content*
