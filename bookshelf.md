@@ -7,6 +7,7 @@ title: Bookshelf
 permalink: /bookshelf
 ---
 
+- [The Bitter Lesson](http://www.incompleteideas.net/IncIdeas/BitterLesson.html)
 - [Striking Thoughts: Bruce Lee's Wisdom for Daily Living](https://www.goodreads.com/en/book/show/259311)
 - [Tuesdays with Morrie](https://www.goodreads.com/book/show/6900.Tuesdays_with_Morrie)
 - [Quantum Mechanics: The Theoretical Minimum](https://www.goodreads.com/el/book/show/18210750-quantum-mechanics)
